@@ -1,0 +1,9 @@
+Time resolution is 1 ps
+
+250.00 ns. Start programming lab_13_sw_led_instr.mem
+ready for flash starting from 0x00000000
+88
+finished write 0x00000058 bytes starting from 0x00000000
+18950675.00 ns. Region has been programmed
+Flashing is complete
+$finish called at time : 23354650 ns : File "C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv" Line 52

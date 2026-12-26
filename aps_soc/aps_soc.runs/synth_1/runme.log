@@ -1,0 +1,665 @@
+
+*** Running vivado
+    with args -log microphase_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source microphase_wrapper.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Mon Dec 21 23:21:16 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source microphase_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 541.492 ; gain = 219.562
+Command: read_checkpoint -auto_incremental -incremental C:/Users/1236a/aps_soc/aps_soc/aps_soc.srcs/utils_1/imports/synth_1/microphase_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/1236a/aps_soc/aps_soc/aps_soc.srcs/utils_1/imports/synth_1/microphase_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top microphase_wrapper -part xc7a35tfgg484-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 25876
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1283.914 ; gain = 543.125
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'microphase_wrapper' [C:/Users/1236a/aps_soc/rtl/microphase_wrapper.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'processor_system' [C:/Users/1236a/aps_soc/rtl/processor_system.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'sys_clk_rst_gen' [C:/Users/1236a/aps_soc/rtl/sys_clk_rst_gen.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/AMDDesignTools/2025.2/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/AMDDesignTools/2025.2/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'sys_clk_rst_gen' (0#1) [C:/Users/1236a/aps_soc/rtl/sys_clk_rst_gen.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'lsu' [C:/Users/1236a/aps_soc/rtl/lsu.sv:1]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/1236a/aps_soc/rtl/lsu.sv:61]
+INFO: [Synth 8-6155] done synthesizing module 'lsu' (0#1) [C:/Users/1236a/aps_soc/rtl/lsu.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'processor_core' [C:/Users/1236a/aps_soc/rtl/processor_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'decoder' [C:/Users/1236a/aps_soc/rtl/main_decoder.sv:1]
+INFO: [Synth 8-226] default block is never used [C:/Users/1236a/aps_soc/rtl/main_decoder.sv:89]
+INFO: [Synth 8-226] default block is never used [C:/Users/1236a/aps_soc/rtl/main_decoder.sv:170]
+INFO: [Synth 8-6155] done synthesizing module 'decoder' (0#1) [C:/Users/1236a/aps_soc/rtl/main_decoder.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'register_file' [C:/Users/1236a/aps_soc/rtl/register_file.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'register_file' (0#1) [C:/Users/1236a/aps_soc/rtl/register_file.sv:1]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/1236a/aps_soc/rtl/processor_core.sv:159]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/1236a/aps_soc/rtl/processor_core.sv:165]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/1236a/aps_soc/rtl/processor_core.sv:173]
+INFO: [Synth 8-6157] synthesizing module 'alu' [C:/Users/1236a/aps_soc/rtl/alu.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fulladder32' [C:/Users/1236a/aps_soc/rtl/fulladder32.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fulladder4' [C:/Users/1236a/aps_soc/rtl/fulladder4.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fulladder' [C:/Users/1236a/aps_soc/rtl/fulladder.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'halfadder' [C:/Users/1236a/aps_soc/rtl/halfadder.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'halfadder' (0#1) [C:/Users/1236a/aps_soc/rtl/halfadder.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fulladder' (0#1) [C:/Users/1236a/aps_soc/rtl/fulladder.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fulladder4' (0#1) [C:/Users/1236a/aps_soc/rtl/fulladder4.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fulladder32' (0#1) [C:/Users/1236a/aps_soc/rtl/fulladder32.sv:1]
+WARNING: [Synth 8-7071] port 'carry_o' of module 'fulladder32' is unconnected for instance 'fulladder32_inst' [C:/Users/1236a/aps_soc/rtl/alu.sv:16]
+WARNING: [Synth 8-7023] instance 'fulladder32_inst' of module 'fulladder32' has 5 connections declared, but only 4 given [C:/Users/1236a/aps_soc/rtl/alu.sv:16]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (0#1) [C:/Users/1236a/aps_soc/rtl/alu.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'csr_controller' [C:/Users/1236a/aps_soc/rtl/csr.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'csr_controller' (0#1) [C:/Users/1236a/aps_soc/rtl/csr.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'interrupt_controller' [C:/Users/1236a/aps_soc/rtl/irq.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'daisy_chain' [C:/Users/1236a/aps_soc/rtl/daisy_chain.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'daisy_chain' (0#1) [C:/Users/1236a/aps_soc/rtl/daisy_chain.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'interrupt_controller' (0#1) [C:/Users/1236a/aps_soc/rtl/irq.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'processor_core' (0#1) [C:/Users/1236a/aps_soc/rtl/processor_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'data_mem' [C:/Users/1236a/aps_soc/rtl/main_memory.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'data_mem' (0#1) [C:/Users/1236a/aps_soc/rtl/main_memory.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'rw_instr_mem' [C:/Users/1236a/aps_soc/rtl/rw_instr_mem.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'rw_instr_mem' (0#1) [C:/Users/1236a/aps_soc/rtl/rw_instr_mem.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'bluster' [C:/Users/1236a/aps_soc/rtl/bluster.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [C:/Users/1236a/aps_soc/rtl/uart_rx.sv:21]
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [C:/Users/1236a/aps_soc/rtl/uart_rx.sv:21]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [C:/Users/1236a/aps_soc/rtl/uart_tx.sv:21]
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [C:/Users/1236a/aps_soc/rtl/uart_tx.sv:21]
+INFO: [Synth 8-6155] done synthesizing module 'bluster' (0#1) [C:/Users/1236a/aps_soc/rtl/bluster.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'sw_sb_ctrl' [C:/Users/1236a/aps_soc/rtl/sw_sb_ctrl.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'sw_sb_ctrl' (0#1) [C:/Users/1236a/aps_soc/rtl/sw_sb_ctrl.sv:1]
+WARNING: [Synth 8-689] width (16) of port connection 'interrupt_return_i' does not match port width (1) of module 'sw_sb_ctrl' [C:/Users/1236a/aps_soc/rtl/processor_system.sv:202]
+INFO: [Synth 8-6157] synthesizing module 'led_sb_ctrl' [C:/Users/1236a/aps_soc/rtl/led_sb_ctrl.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'led_sb_ctrl' (0#1) [C:/Users/1236a/aps_soc/rtl/led_sb_ctrl.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'processor_system' (0#1) [C:/Users/1236a/aps_soc/rtl/processor_system.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'microphase_wrapper' (0#1) [C:/Users/1236a/aps_soc/rtl/microphase_wrapper.sv:1]
+WARNING: [Synth 8-87] always_comb on 'core_rd_o_reg' did not result in combinational logic [C:/Users/1236a/aps_soc/rtl/lsu.sv:64]
+WARNING: [Synth 8-87] always_comb on 'a_reg' did not result in combinational logic [C:/Users/1236a/aps_soc/rtl/alu.sv:18]
+WARNING: [Synth 8-87] always_comb on 'b_reg' did not result in combinational logic [C:/Users/1236a/aps_soc/rtl/alu.sv:19]
+WARNING: [Synth 8-87] always_comb on 'a_reg' did not result in combinational logic [C:/Users/1236a/aps_soc/rtl/processor_core.sv:160]
+WARNING: [Synth 8-87] always_comb on 'b_reg' did not result in combinational logic [C:/Users/1236a/aps_soc/rtl/processor_core.sv:166]
+WARNING: [Synth 8-87] always_comb on 'wb_data_reg' did not result in combinational logic [C:/Users/1236a/aps_soc/rtl/processor_core.sv:149]
+WARNING: [Synth 8-6014] Unused sequential element parity_bit_reg was removed.  [C:/Users/1236a/aps_soc/rtl/uart_rx.sv:201]
+WARNING: [Synth 8-7137] Register flash_counter_reg in module bluster has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/1236a/aps_soc/rtl/bluster.sv:166]
+WARNING: [Synth 8-3848] Net led_o in module/entity microphase_wrapper does not have driver. [C:/Users/1236a/aps_soc/rtl/microphase_wrapper.sv:7]
+WARNING: [Synth 8-3848] Net gpio_o in module/entity microphase_wrapper does not have driver. [C:/Users/1236a/aps_soc/rtl/microphase_wrapper.sv:9]
+WARNING: [Synth 8-7129] Port write_data_i[31] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[30] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[29] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[28] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[27] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[26] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[25] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[24] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[23] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[22] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[21] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[20] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[19] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[18] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[17] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[16] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[15] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[14] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[13] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[12] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[11] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[10] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[9] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[8] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[7] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[6] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[5] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[4] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[3] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[2] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[1] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_data_i[0] in module sw_sb_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stopbit_i[0] in module uart_tx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stopbit_i[1] in module uart_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stopbit_i[0] in module uart_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[31] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[30] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[29] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[28] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[27] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[26] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[25] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[24] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[23] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[22] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[21] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[20] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[19] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[18] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[17] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[16] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[1] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_addr_i[0] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[31] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[30] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[29] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[28] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[27] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[26] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[25] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[24] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[23] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[22] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[21] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[20] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[19] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[18] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[17] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[16] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[1] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr_i[0] in module rw_instr_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[31] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[30] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[29] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[28] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[27] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[26] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[25] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[24] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[23] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[22] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[21] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[20] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[19] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[18] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[17] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[1] in module data_mem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_i[0] in module data_mem is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1426.844 ; gain = 686.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1426.844 ; gain = 686.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1426.844 ; gain = 686.055
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.050 . Memory (MB): peak = 1426.844 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/1236a/aps_soc/xdc/a7_lite_master.xdc]
+WARNING: [Vivado 12-584] No ports matched 'sw_i[0],'. [C:/Users/1236a/aps_soc/xdc/a7_lite_master.xdc:73]
+Finished Parsing XDC File [C:/Users/1236a/aps_soc/xdc/a7_lite_master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/1236a/aps_soc/xdc/a7_lite_master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/microphase_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/microphase_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1491.715 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1491.715 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1491.715 ; gain = 750.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tfgg484-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1491.715 ; gain = 750.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1491.715 ; gain = 750.926
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'CS_reg' in module 'uart_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'CS_reg' in module 'uart_tx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'bluster'
+WARNING: [Synth 8-327] inferring latch for variable 'core_rd_o_reg' [C:/Users/1236a/aps_soc/rtl/lsu.sv:64]
+WARNING: [Synth 8-327] inferring latch for variable 'a_reg' [C:/Users/1236a/aps_soc/rtl/alu.sv:18]
+WARNING: [Synth 8-327] inferring latch for variable 'b_reg' [C:/Users/1236a/aps_soc/rtl/alu.sv:19]
+WARNING: [Synth 8-327] inferring latch for variable 'a_reg' [C:/Users/1236a/aps_soc/rtl/processor_core.sv:160]
+WARNING: [Synth 8-327] inferring latch for variable 'b_reg' [C:/Users/1236a/aps_soc/rtl/processor_core.sv:166]
+WARNING: [Synth 8-327] inferring latch for variable 'wb_data_reg' [C:/Users/1236a/aps_soc/rtl/processor_core.sv:149]
+WARNING: [Synth 8-6841] Block RAM (ram_reg) originally specified as a Byte Wide Write Enable RAM cannot take advantage of ByteWide feature and is implemented with single write enable per RAM due to following reason.
+(address width (15) is more than optimal threshold of 12. Implementing using BWWE will require more logic and timing would be suboptimal. Please use attribute ram_decomp = power if BWWE is desired.)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+               START_BIT |                              001 |                              001
+                    DATA |                              010 |                              010
+               SAVE_DATA |                              011 |                              011
+                  PARITY |                              100 |                              100
+                STOP_BIT |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'CS_reg' using encoding 'sequential' in module 'uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+               START_BIT |                              001 |                              001
+                    DATA |                              010 |                              010
+                  PARITY |                              011 |                              011
+          STOP_BIT_FIRST |                              100 |                              100
+           STOP_BIT_LAST |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'CS_reg' using encoding 'sequential' in module 'uart_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+        RCV_NEXT_COMMAND |                              001 |                              000
+                INIT_MSG |                              101 |                              001
+                RCV_SIZE |                              100 |                              010
+                SIZE_ACK |                              011 |                              011
+                   FLASH |                              010 |                              100
+               FLASH_ACK |                              000 |                              101
+                  iSTATE |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'bluster'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1491.715 ; gain = 750.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 2     
+	   2 Input   32 Bit       Adders := 4     
+	   2 Input   16 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 16    
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 65    
++---Registers : 
+	               32 Bit    Registers := 14    
+	               16 Bit    Registers := 6     
+	                8 Bit    Registers := 10    
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 11    
++---RAMs : 
+	            1024K Bit	(32768 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   6 Input   32 Bit        Muxes := 1     
+	   4 Input   32 Bit        Muxes := 6     
+	   2 Input   32 Bit        Muxes := 23    
+	   2 Input   16 Bit        Muxes := 10    
+	   4 Input    8 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 19    
+	   6 Input    8 Bit        Muxes := 1     
+	   3 Input    8 Bit        Muxes := 1     
+	   4 Input    6 Bit        Muxes := 1     
+	   7 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
+	   6 Input    4 Bit        Muxes := 1     
+	   3 Input    4 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 4     
+	   2 Input    3 Bit        Muxes := 13    
+	   2 Input    2 Bit        Muxes := 2     
+	  12 Input    2 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 31    
+	   6 Input    1 Bit        Muxes := 18    
+	   8 Input    1 Bit        Muxes := 1     
+	  12 Input    1 Bit        Muxes := 4     
+	   4 Input    1 Bit        Muxes := 6     
+	   3 Input    1 Bit        Muxes := 3     
+	   7 Input    1 Bit        Muxes := 2     
+	   9 Input    1 Bit        Muxes := 1     
+	  17 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port stopbit_i[0] in module uart_tx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stopbit_i[1] in module uart_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stopbit_i[0] in module uart_rx is either unconnected or has no load
+WARNING: [Synth 8-6841] Block RAM (processor_system_inst/data_mem_inst/ram_reg) originally specified as a Byte Wide Write Enable RAM cannot take advantage of ByteWide feature and is implemented with single write enable per RAM due to following reason.
+(address width (15) is more than optimal threshold of 12. Implementing using BWWE will require more logic and timing would be suboptimal. Please use attribute ram_decomp = power if BWWE is desired.)
+WARNING: [Synth 8-3332] Sequential element (a_reg[31]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[30]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[29]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[28]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[27]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[26]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[25]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[24]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[23]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[22]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[21]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[20]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[19]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[18]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[17]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[16]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[15]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[14]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[13]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[12]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[11]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[10]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[9]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[8]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[7]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[6]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[5]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[4]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[3]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[2]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[1]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (a_reg[0]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[31]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[30]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[29]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[28]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[27]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[26]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[25]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[24]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[23]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[22]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[21]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[20]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[19]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[18]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[17]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[16]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[15]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[14]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[13]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[12]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[11]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[10]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[9]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[8]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[7]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[6]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[5]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[4]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[3]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[2]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[1]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (b_reg[0]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[31]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[30]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[29]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[28]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[27]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[26]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[25]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[24]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[23]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[22]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[21]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[20]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[19]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[18]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[17]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[16]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[15]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[14]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[13]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[12]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[11]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[10]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[9]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[8]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[7]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[6]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[5]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[4]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[3]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[2]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[1]) is unused and will be removed from module processor_core.
+WARNING: [Synth 8-3332] Sequential element (wb_data_reg[0]) is unused and will be removed from module processor_core.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:00 ; elapsed = 00:01:02 . Memory (MB): peak = 1648.547 ; gain = 907.758
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++-------------------+---------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name        | RTL Object                                  | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------+---------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|microphase_wrapper | processor_system_inst/data_mem_inst/ram_reg | 32 K x 32(READ_FIRST)  | W |   | 32 K x 32(WRITE_FIRST) |   | R | Port A and B     | 0      | 32     | 
++-------------------+---------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------------------------+-------------------------------------------------+-----------+----------------------+----------------+
+|Module Name                       | RTL Object                                      | Inference | Size (Depth x Width) | Primitives     | 
++----------------------------------+-------------------------------------------------+-----------+----------------------+----------------+
+|\processor_system_inst/core_inst  | register_file_inst/rf_mem_reg                   | Implied   | 32 x 32              | RAM32M x 12    | 
+|microphase_wrapper                | processor_system_inst/rw_instr_mem_inst/ROM_reg | Implied   | 16 K x 32            | RAM64M x 2156  | 
++----------------------------------+-------------------------------------------------+-----------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:05 ; elapsed = 00:01:07 . Memory (MB): peak = 1648.547 ; gain = 907.758
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:17 ; elapsed = 00:01:19 . Memory (MB): peak = 1666.273 ; gain = 925.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-------------------+---------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name        | RTL Object                                  | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------+---------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|microphase_wrapper | processor_system_inst/data_mem_inst/ram_reg | 32 K x 32(READ_FIRST)  | W |   | 32 K x 32(WRITE_FIRST) |   | R | Port A and B     | 0      | 32     | 
++-------------------+---------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++----------------------------------+-------------------------------------------------+-----------+----------------------+----------------+
+|Module Name                       | RTL Object                                      | Inference | Size (Depth x Width) | Primitives     | 
++----------------------------------+-------------------------------------------------+-----------+----------------------+----------------+
+|\processor_system_inst/core_inst  | register_file_inst/rf_mem_reg                   | Implied   | 32 x 32              | RAM32M x 12    | 
+|microphase_wrapper                | processor_system_inst/rw_instr_mem_inst/ROM_reg | Implied   | 16 K x 32            | RAM64M x 2156  | 
++----------------------------------+-------------------------------------------------+-----------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_0_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_0_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_0_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_0_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_0_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_0_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_0_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_0_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_1_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_1_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_1_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_1_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_1_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_1_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_1_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_1_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_2_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_2_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_2_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_2_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_2_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_2_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_2_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_2_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_3_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_3_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_3_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_3_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_3_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_3_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_3_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance processor_system_inst/data_mem_inst/ram_reg_3_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:25 ; elapsed = 00:01:27 . Memory (MB): peak = 1772.051 ; gain = 1031.262
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:29 ; elapsed = 00:01:32 . Memory (MB): peak = 1906.848 ; gain = 1166.059
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:29 ; elapsed = 00:01:32 . Memory (MB): peak = 1906.848 ; gain = 1166.059
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:30 ; elapsed = 00:01:33 . Memory (MB): peak = 1906.848 ; gain = 1166.059
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:30 ; elapsed = 00:01:33 . Memory (MB): peak = 1906.848 ; gain = 1166.059
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:30 ; elapsed = 00:01:33 . Memory (MB): peak = 1915.441 ; gain = 1174.652
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:30 ; elapsed = 00:01:33 . Memory (MB): peak = 1915.441 ; gain = 1174.652
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     4|
+|2     |CARRY4   |    89|
+|3     |LUT1     |    63|
+|4     |LUT2     |   387|
+|5     |LUT3     |   416|
+|6     |LUT4     |   337|
+|7     |LUT5     |   386|
+|8     |LUT6     |  2840|
+|9     |MUXF7    |   866|
+|10    |MUXF8    |   413|
+|11    |RAM32M   |    10|
+|12    |RAM32X1D |     4|
+|13    |RAM64M   |  2156|
+|14    |RAMB36E1 |    32|
+|15    |FDCE     |   867|
+|16    |FDPE     |    55|
+|17    |LD       |    96|
+|18    |LDC      |    32|
+|19    |IBUF     |     9|
+|20    |OBUF     |     7|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:30 ; elapsed = 00:01:33 . Memory (MB): peak = 1915.441 ; gain = 1174.652
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 107 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:21 ; elapsed = 00:01:31 . Memory (MB): peak = 1915.441 ; gain = 1109.781
+Synthesis Optimization Complete : Time (s): cpu = 00:01:31 ; elapsed = 00:01:34 . Memory (MB): peak = 1915.441 ; gain = 1174.652
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.200 . Memory (MB): peak = 1920.633 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3698 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 3 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1930.789 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2298 instances were transformed.
+  LD => LDCE: 96 instances
+  LDC => LDCE: 32 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 10 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 2156 instances
+
+Synth Design complete | Checksum: aaad2590
+INFO: [Common 17-83] Releasing license: Synthesis
+111 Infos, 209 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:41 ; elapsed = 00:01:47 . Memory (MB): peak = 1930.789 ; gain = 1382.930
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.044 . Memory (MB): peak = 1930.789 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/1236a/aps_soc/aps_soc/aps_soc.runs/synth_1/microphase_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file microphase_wrapper_utilization_synth.rpt -pb microphase_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 21 23:23:17 2026...

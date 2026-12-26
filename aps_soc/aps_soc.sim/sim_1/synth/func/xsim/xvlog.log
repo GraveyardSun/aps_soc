@@ -1,0 +1,39 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/1236a/aps_soc/aps_soc/aps_soc.sim/sim_1/synth/func/xsim/lab_15_tb_system_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-311] analyzing module bluster
+INFO: [VRFC 10-311] analyzing module csr_controller
+INFO: [VRFC 10-311] analyzing module daisy_chain
+INFO: [VRFC 10-311] analyzing module data_mem
+INFO: [VRFC 10-311] analyzing module interrupt_controller
+INFO: [VRFC 10-311] analyzing module led_sb_ctrl
+INFO: [VRFC 10-311] analyzing module lsu
+INFO: [VRFC 10-311] analyzing module microphase_wrapper
+INFO: [VRFC 10-311] analyzing module processor_core
+INFO: [VRFC 10-311] analyzing module processor_system
+INFO: [VRFC 10-311] analyzing module rw_instr_mem
+INFO: [VRFC 10-311] analyzing module sw_sb_ctrl
+INFO: [VRFC 10-311] analyzing module sys_clk_rst_gen
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_01.tb_fulladder4.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_01_tb_fulladder4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_08_tb_lsu
+ERROR: [VRFC 10-2989] 'decoder_pkg' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:12]
+ERROR: [VRFC 10-2989] 'LDST_B' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:91]
+ERROR: [VRFC 10-2989] 'LDST_B' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:93]
+ERROR: [VRFC 10-8530] module 'lab_08_tb_lsu' is ignored due to previous errors [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:11]
+INFO: [VRFC 10-311] analyzing module lsu_ref
+ERROR: [VRFC 10-2989] 'decoder_pkg' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:232]
+ERROR: [VRFC 10-2989] 'LDST_B' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:257]
+ERROR: [VRFC 10-2989] 'LDST_H' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:266]
+ERROR: [VRFC 10-2989] 'LDST_W' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:272]
+ERROR: [VRFC 10-2989] 'LDST_BU' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:273]
+ERROR: [VRFC 10-2989] 'LDST_HU' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:282]
+ERROR: [VRFC 10-2989] 'LDST_B' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:294]
+ERROR: [VRFC 10-2989] 'LDST_H' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:303]
+ERROR: [VRFC 10-2989] 'LDST_B' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:317]
+ERROR: [VRFC 10-2989] 'LDST_H' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:318]
+ERROR: [VRFC 10-2989] 'LDST_W' is not declared [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:319]
+ERROR: [VRFC 10-8530] module 'lsu_ref' is ignored due to previous errors [C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv:209]

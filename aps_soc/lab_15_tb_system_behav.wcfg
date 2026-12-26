@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="lab_15_tb_system_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="alu_opcodes_pkg" />
+            <top_module name="bluster_pkg" />
+            <top_module name="csr_pkg" />
+            <top_module name="decoder_pkg" />
+            <top_module name="glbl" />
+            <top_module name="lab_15_tb_system" />
+            <top_module name="memory_pkg" />
+            <top_module name="peripheral_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="7.268305000 ms"></ZoomStartTime>
+      <ZoomEndTime time="66.518305001 ms"></ZoomEndTime>
+      <Cursor1Time time="23.354650000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="211"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="45" />
+   <wvobject fp_name="/lab_15_tb_system/DUT/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/resetn_i" type="logic">
+      <obj_property name="ElementShortName">resetn_i</obj_property>
+      <obj_property name="ObjectShortName">resetn_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/sw_i" type="array">
+      <obj_property name="ElementShortName">sw_i[1:0]</obj_property>
+      <obj_property name="ObjectShortName">sw_i[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/led_o" type="array">
+      <obj_property name="ElementShortName">led_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">led_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/rx_i" type="logic">
+      <obj_property name="ElementShortName">rx_i</obj_property>
+      <obj_property name="ObjectShortName">rx_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/tx_o" type="logic">
+      <obj_property name="ElementShortName">tx_o</obj_property>
+      <obj_property name="ObjectShortName">tx_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/instr" type="array">
+      <obj_property name="ElementShortName">instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/instr_addr" type="array">
+      <obj_property name="ElementShortName">instr_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/instr_write_addr" type="array">
+      <obj_property name="ElementShortName">instr_write_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_write_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/instr_write_data" type="array">
+      <obj_property name="ElementShortName">instr_write_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_write_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/instr_write_enable" type="logic">
+      <obj_property name="ElementShortName">instr_write_enable</obj_property>
+      <obj_property name="ObjectShortName">instr_write_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/blstr_data_addr" type="array">
+      <obj_property name="ElementShortName">blstr_data_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">blstr_data_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/blstr_data_wdata" type="array">
+      <obj_property name="ElementShortName">blstr_data_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">blstr_data_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/blstr_data_we" type="logic">
+      <obj_property name="ElementShortName">blstr_data_we</obj_property>
+      <obj_property name="ObjectShortName">blstr_data_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/core_rst" type="logic">
+      <obj_property name="ElementShortName">core_rst</obj_property>
+      <obj_property name="ObjectShortName">core_rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_we" type="logic">
+      <obj_property name="ElementShortName">mem_we</obj_property>
+      <obj_property name="ObjectShortName">mem_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_wd" type="array">
+      <obj_property name="ElementShortName">mem_wd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/addr" type="array">
+      <obj_property name="ElementShortName">addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_addr" type="array">
+      <obj_property name="ElementShortName">mem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_rd" type="array">
+      <obj_property name="ElementShortName">mem_rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_be" type="array">
+      <obj_property name="ElementShortName">mem_be[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_be[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_ready" type="logic">
+      <obj_property name="ElementShortName">mem_ready</obj_property>
+      <obj_property name="ObjectShortName">mem_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/req" type="logic">
+      <obj_property name="ElementShortName">req</obj_property>
+      <obj_property name="ObjectShortName">req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_req_lsu" type="logic">
+      <obj_property name="ElementShortName">mem_req_lsu</obj_property>
+      <obj_property name="ObjectShortName">mem_req_lsu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_we_lsu" type="logic">
+      <obj_property name="ElementShortName">mem_we_lsu</obj_property>
+      <obj_property name="ObjectShortName">mem_we_lsu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_be_lsu" type="array">
+      <obj_property name="ElementShortName">mem_be_lsu[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_be_lsu[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_addr_lsu" type="array">
+      <obj_property name="ElementShortName">mem_addr_lsu[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr_lsu[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_wd_lsu" type="array">
+      <obj_property name="ElementShortName">mem_wd_lsu[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wd_lsu[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/mem_rd_lsu" type="array">
+      <obj_property name="ElementShortName">mem_rd_lsu[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_rd_lsu[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/core_req" type="logic">
+      <obj_property name="ElementShortName">core_req</obj_property>
+      <obj_property name="ObjectShortName">core_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/core_we" type="logic">
+      <obj_property name="ElementShortName">core_we</obj_property>
+      <obj_property name="ObjectShortName">core_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/core_size" type="array">
+      <obj_property name="ElementShortName">core_size[2:0]</obj_property>
+      <obj_property name="ObjectShortName">core_size[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/core_addr" type="array">
+      <obj_property name="ElementShortName">core_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">core_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/core_wd" type="array">
+      <obj_property name="ElementShortName">core_wd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">core_wd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/core_rd" type="array">
+      <obj_property name="ElementShortName">core_rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">core_rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/stall" type="logic">
+      <obj_property name="ElementShortName">stall</obj_property>
+      <obj_property name="ObjectShortName">stall</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/irq_req" type="array">
+      <obj_property name="ElementShortName">irq_req[15:0]</obj_property>
+      <obj_property name="ObjectShortName">irq_req[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/irq_ret" type="array">
+      <obj_property name="ElementShortName">irq_ret[15:0]</obj_property>
+      <obj_property name="ObjectShortName">irq_ret[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/sysclk" type="logic">
+      <obj_property name="ElementShortName">sysclk</obj_property>
+      <obj_property name="ObjectShortName">sysclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/out" type="array">
+      <obj_property name="ElementShortName">out[255:0]</obj_property>
+      <obj_property name="ObjectShortName">out[255:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/sw_rd" type="array">
+      <obj_property name="ElementShortName">sw_rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sw_rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/led_rd" type="array">
+      <obj_property name="ElementShortName">led_rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">led_rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/led" type="array">
+      <obj_property name="ElementShortName">led[15:0]</obj_property>
+      <obj_property name="ObjectShortName">led[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_15_tb_system/DUT/sw" type="array">
+      <obj_property name="ElementShortName">sw[15:0]</obj_property>
+      <obj_property name="ObjectShortName">sw[15:0]</obj_property>
+   </wvobject>
+</wave_config>

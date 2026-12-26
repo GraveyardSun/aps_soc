@@ -1,0 +1,25 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"lab_15_tb_system_func_impl.v" \
+
+sv xil_defaultlib  --include "../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../../../tb/lab_01.tb_fulladder4.sv" \
+"../../../../../../tb/lab_08.tb_lsu.sv" \
+"../../../../../../tb/lab_15.tb_bluster.sv" \
+"../../../../../../tb/lab_12.tb_daisy_chain.sv" \
+"../../../../../../tb/lab_11.tb_processor_system.sv" \
+"../../../../../../tb/lab_05.tb_decoder.sv" \
+"../../../../../../tb/lab_06.tb_data_mem.sv" \
+"../../../../../../tb/lab_13.tb_processor_system.sv" \
+"../../../../../../tb/lab_01.tb_fulladder32.sv" \
+"../../../../../../tb/lab_04.tb_cybercobra.sv" \
+"../../../../../../tb/lab_01.tb_fulladder.sv" \
+"../../../../../../tb/lab_03.tb_register_file.sv" \
+"../../../../../../tb/lab_10.tb_csr.sv" \
+"../../../../../../tb/lab_02.tb_alu.sv" \
+"../../../../../../tb/lab_07.tb_processor_system.sv" \
+"../../../../../../tb/lab_10.tb_irq.sv" \
+"../../../../../../tb/lab_15.tb_system.sv" \
+
+# Do not sort compile order
+nosort

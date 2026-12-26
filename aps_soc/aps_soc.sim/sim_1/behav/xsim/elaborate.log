@@ -1,0 +1,153 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot lab_15_tb_system_behav xil_defaultlib.lab_15_tb_system xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 6 for port 'sw_i' [C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv:112]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 4 for port 'div_i' [C:/Users/1236a/aps_soc/rtl/processor_system.sv:111]
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 1 for port 'interrupt_return_i' [C:/Users/1236a/aps_soc/rtl/processor_system.sv:202]
+WARNING: [VRFC 10-3823] variable 'tx_o' might have multiple concurrent drivers [C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv:109]
+WARNING: [VRFC 10-3823] variable 'core_reset' might have multiple concurrent drivers [C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv:115]
+WARNING: [VRFC 10-3823] variable 'rx_data' might have multiple concurrent drivers [C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv:125]
+WARNING: [VRFC 10-3823] variable 'rx_valid' might have multiple concurrent drivers [C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv:126]
+WARNING: [VRFC 10-3823] variable 'tx_busy' might have multiple concurrent drivers [C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv:133]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/include/bluster_pkg.sv" Line 12. Module bluster_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/include/peripheral_pkg.sv" Line 11. Module peripheral_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/include/decoder_pkg.sv" Line 1. Module decoder_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/include/alu_opcodes_pkg.sv" Line 11. Module alu_opcodes_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/include/csr_pkg.sv" Line 11. Module csr_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/include/memory_pkg.sv" Line 11. Module memory_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv" Line 11. Module lab_15_tb_system doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/processor_system.sv" Line 1. Module processor_system doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/sys_clk_rst_gen.sv" Line 11. Module sys_clk_rst_gen doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/lsu.sv" Line 1. Module lsu doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/processor_core.sv" Line 1. Module processor_core doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/main_decoder.sv" Line 1. Module decoder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/register_file.sv" Line 1. Module register_file doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/alu.sv" Line 1. Module alu doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder32.sv" Line 1. Module fulladder32_default doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder4.sv" Line 1. Module fulladder4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder4.sv" Line 1. Module fulladder4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder4.sv" Line 1. Module fulladder4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder4.sv" Line 1. Module fulladder4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder4.sv" Line 1. Module fulladder4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder4.sv" Line 1. Module fulladder4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder4.sv" Line 1. Module fulladder4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/fulladder.sv" Line 1. Module fulladder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/1236a/aps_soc/rtl/halfadder.sv" Line 1. Module halfadder doesn't have a timescale but at least one module in design has a timescale.
+INFO: [Common 17-14] Message 'XSIM 43-4099' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.bluster_pkg
+WARNING: [XSIM 43-3373] "C:/Users/1236a/aps_soc/rtl/include/bluster_pkg.sv" Line 69. System function $fscanf is used as system task. This system function should have a LHS e.g. x=$fscanf().
+WARNING: [XSIM 43-3373] "C:/Users/1236a/aps_soc/rtl/include/bluster_pkg.sv" Line 72. System function $fscanf is used as system task. This system function should have a LHS e.g. x=$fscanf().
+Compiling package xil_defaultlib.peripheral_pkg
+Compiling package xil_defaultlib.decoder_pkg
+Compiling package xil_defaultlib.alu_opcodes_pkg
+Compiling package xil_defaultlib.csr_pkg
+Compiling package xil_defaultlib.memory_pkg
+Compiling module unisims_ver.BUFG
+Compiling module xil_defaultlib.sys_clk_rst_gen
+Compiling module xil_defaultlib.lsu
+Compiling module xil_defaultlib.decoder
+Compiling module xil_defaultlib.register_file
+Compiling module xil_defaultlib.halfadder
+Compiling module xil_defaultlib.fulladder
+Compiling module xil_defaultlib.fulladder4
+Compiling module xil_defaultlib.fulladder32_default
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.csr_controller
+Compiling module xil_defaultlib.daisy_chain
+Compiling module xil_defaultlib.interrupt_controller
+Compiling module xil_defaultlib.processor_core
+Compiling module xil_defaultlib.data_mem
+Compiling module xil_defaultlib.rw_instr_mem
+Compiling module xil_defaultlib.uart_rx
+Compiling module xil_defaultlib.uart_tx
+Compiling module xil_defaultlib.bluster
+Compiling module xil_defaultlib.sw_sb_ctrl
+Compiling module xil_defaultlib.led_sb_ctrl
+Compiling module xil_defaultlib.processor_system
+Compiling module xil_defaultlib.lab_15_tb_system
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot lab_15_tb_system_behav

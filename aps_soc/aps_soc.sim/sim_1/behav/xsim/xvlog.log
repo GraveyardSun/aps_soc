@@ -1,0 +1,98 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/include/alu_opcodes_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/include/csr_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/include/memory_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/include/peripheral_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/include/bluster_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/include/decoder_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/alu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/csr.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module csr_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/daisy_chain.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module daisy_chain
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/fulladder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fulladder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/fulladder32.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fulladder32
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/fulladder4.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fulladder4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/halfadder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module halfadder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/irq.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module interrupt_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/led_sb_ctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module led_sb_ctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/lsu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lsu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/register_file.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register_file
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/main_decoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/processor_core.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module processor_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/main_memory.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/rw_instr_mem.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rw_instr_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/sw_sb_ctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sw_sb_ctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/sys_clk_rst_gen.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sys_clk_rst_gen
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/uart_rx.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/uart_tx.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/bluster.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bluster
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/processor_system.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module processor_system
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/rtl/microphase_wrapper.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module microphase_wrapper
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_01.tb_fulladder4.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_01_tb_fulladder4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_08.tb_lsu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_08_tb_lsu
+INFO: [VRFC 10-311] analyzing module lsu_ref
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_15.tb_bluster.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_15_tb_bluster
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_12.tb_daisy_chain.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_12_tb_daisy_chain
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_11.tb_processor_system.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_11_tb_processor_system
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_05.tb_decoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_05_tb_decoder
+INFO: [VRFC 10-311] analyzing module gpr_we_table
+INFO: [VRFC 10-311] analyzing module csr_we_table
+INFO: [VRFC 10-311] analyzing module mem_req_table
+INFO: [VRFC 10-311] analyzing module mem_we_table
+INFO: [VRFC 10-311] analyzing module branch_table
+INFO: [VRFC 10-311] analyzing module jalr_table
+INFO: [VRFC 10-311] analyzing module decoder_ref
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_06.tb_data_mem.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_06_tb_data_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_13.tb_processor_system.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_13_tb_processor_system
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_01.tb_fulladder32.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_01_tb_fulladder32
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_04.tb_cybercobra.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_04_tb_CYBERcobra
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_01.tb_fulladder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_01_tb_fulladder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_03.tb_register_file.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_03_tb_register_file
+INFO: [VRFC 10-311] analyzing module register_file_ref
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_10.tb_csr.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_10_tb_csr
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_02.tb_alu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_02_tb_alu
+WARNING: [VRFC 10-3824] variable 'flag_opcodes_1' must explicitly be declared as automatic or static [C:/Users/1236a/aps_soc/tb/lab_02.tb_alu.sv:142]
+WARNING: [VRFC 10-3824] variable 'flag_opcodes_2' must explicitly be declared as automatic or static [C:/Users/1236a/aps_soc/tb/lab_02.tb_alu.sv:143]
+WARNING: [VRFC 10-3824] variable 'flag_opcodes_3' must explicitly be declared as automatic or static [C:/Users/1236a/aps_soc/tb/lab_02.tb_alu.sv:144]
+WARNING: [VRFC 10-3824] variable 'flag_opcodes_4' must explicitly be declared as automatic or static [C:/Users/1236a/aps_soc/tb/lab_02.tb_alu.sv:145]
+INFO: [VRFC 10-311] analyzing module alu_ref
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_07.tb_processor_system.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_07_tb_processor_system
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_10.tb_irq.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_10_tb_irq
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/1236a/aps_soc/tb/lab_15.tb_system.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_15_tb_system

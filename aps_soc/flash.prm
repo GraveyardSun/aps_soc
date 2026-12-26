@@ -1,0 +1,14 @@
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX1
+Size               16M
+Start Address      0x00000000
+End Address        0x00FFFFFF
+Checksum           0xDDE39060
+Fill Value         0xFF
+
+Addr1         Addr2         Date                    File(s)                                                                      Checksum
+0x00000000    0x0021728B    Dec 16 18:04:49 2026    C:/Users/1236a/aps_soc/aps_soc/aps_soc.runs/impl_1/microphase_wrapper.bit    0x0034A9D4
+File Checksum Total                                                                                                              0x0034A9D4
